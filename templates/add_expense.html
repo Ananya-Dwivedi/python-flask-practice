@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+  </head>
+  <body>
+    <h1>ADD STUDENT</h1>
+    <form action="/add" method="POST">
+      <input type="text" name="amount" placeholder="ENTER THE AMOUNT: " />
+      <select name="category">
+        <option value="food">food</option>
+        <option value="transport">transport</option>
+        <option value="shopping">shopping</option>
+        <option value="bills">bills</option>
+      </select>
+      <textarea name="description" placeholder="Description"></textarea>
+      <button type="submit">ADD</button>
+    </form>
+  </body>
+</html>

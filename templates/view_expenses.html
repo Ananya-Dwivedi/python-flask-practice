@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>All Expenses</title>
+  </head>
+  <body>
+    <h1>All Expenses</h1>
+
+    {% if expenses %}
+    <table border="1">
+      <tr>
+        <th>AMOUNT</th>
+        <th>CATEGORY</th>
+        <th>DESCRIPTION</th>
+      </tr>
+      {% for expense in expenses %}
+      <tr>
+        <td>{{ expense['amount'] }}</td>
+        <td>{{ expense['category'] }}</td>
+        <td>{{ expense['description'] }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    {% else %}
+    <p>No students yet</p>
+    {% endif %}
+
+    <a href="/">Add expense</a>
+  </body>
+</html>

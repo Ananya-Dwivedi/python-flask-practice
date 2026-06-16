@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Search Results</title>
+  </head>
+  <body>
+    <h1>Search Results</h1>
+
+    {% if filtered %}
+    <p>Found {{ filtered | length }} expenses</p>
+    <table border="1">
+      <tr>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Description</th>
+      </tr>
+      {% for expense in filtered %}
+      <tr>
+        <td>{{ expense['amount'] }}</td>
+        <td>{{ expense['category'] }}</td>
+        <td>{{ expense['description'] }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    <p><strong>Total: Rs {{ total }}</strong></p>
+    {% else %}
+    <p>No expenses found</p>
+    {% endif %}
+
+    <a href="/">Back to home</a>
+  </body>
+</html>
